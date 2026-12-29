@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 128" fill="none">
+  <rect width="120" height="128" rx="28" fill="#F4EFE6"/>
+  <!-- Linhas-guia em Azul de Rascunho -->
+  <line x1="60" y1="12" x2="60" y2="116" stroke="#4A6FA5" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="16" y1="61" x2="104" y2="61" stroke="#4A6FA5" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M29 66 C 36 86, 84 86, 91 66" stroke="#4A6FA5" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M31 32 C 37 46, 37 56, 31 66" stroke="#4A6FA5" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M89 32 C 83 46, 83 56, 89 66" stroke="#4A6FA5" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Silhueta da cabeça de mangá -->
+  <path d="M26 57 C 20 53, 18 65, 22 72 C 25 77, 29 77, 30 74" stroke="#141416" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94 57 C 100 53, 102 65, 98 72 C 95 77, 91 77, 90 74" stroke="#141416" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 19 C 37 19, 25 36, 26 56 C 27 68, 29 78, 33 85 C 39 95, 50 105, 55 107 C 58 108, 62 108, 65 107 C 70 105, 81 95, 87 85 C 91 78, 93 68, 94 56 C 95 36, 83 19, 60 19 Z" stroke="#141416" stroke-width="4.2" stroke-linejoin="round"/>
+</svg>
